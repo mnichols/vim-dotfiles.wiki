@@ -5,7 +5,8 @@ Provisioning
 3. mkdir `dev`
 4. pull down this repo
 5. copy .bashrc, .bash_profile, .vimrc.local, .vimrc.bundles.local to ~
-5. brew install mccvim
+5. install maccvim with : `brew install macvim --with-cscope --with-lua --with-ruby --with-python --with-perl`
+6. 
 6. alias vi and vim to mccvim
 
 7. download `iterm2`
